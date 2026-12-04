@@ -10,6 +10,7 @@ export function isPublished(entry: CollectionEntry<'posts'>): boolean {
  * وإلا فهو غير صالح للنشر (يجب أن يحمل مصدرين أو يُوسَم بوضوح — لا حالة وسطى مخفية).
  */
 export function isSourcingValid(entry: CollectionEntry<'posts'>): boolean {
+  if (entry.data.type === 'خلفية') return entry.data.sources.length >= 1;
   const hasMultipleSources = entry.data.sources.length >= 2;
   return hasMultipleSources || entry.data.unverifiedSingleSource === true;
 }

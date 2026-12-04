@@ -5,7 +5,7 @@ const posts = defineCollection({
   schema: z.object({
     title: z.string(),
     publishDate: z.date(),
-    type: z.enum(['خبر', 'تحليل']),
+    type: z.enum(['خبر', 'تحليل', 'خلفية']),
     sensitivity: z.enum(['عادي', 'حساس_قيد_المراجعة']).default('عادي'),
     sources: z.array(z.string()).min(1),
     unverifiedSingleSource: z.boolean().default(false),

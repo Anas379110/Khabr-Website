@@ -8,9 +8,9 @@ const allPosts = await getCollection('posts', isPublished);
 const latest = sortByDateDesc(allPosts).slice(0, 10);
 ---
 <BaseLayout title="الرئيسية">
-  <h1 class="text-2xl font-bold mb-6">آخر الأخبار والتحليلات</h1>
+  <h1 class="text-2xl font-bold mb-6">خلفيات عن سوريا والمنطقة</h1>
   {latest.length === 0 ? (
-    <p class="text-neutral-500">لا توجد أخبار منشورة بعد.</p>
+    <p class="text-neutral-500">لا يوجد محتوى منشور بعد.</p>
   ) : (
     <div class="grid gap-4 md:grid-cols-2">
       {latest.map((entry) => <PostCard entry={entry} />)}
