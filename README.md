@@ -1,19 +1,24 @@
-# Khabr — Syria & Middle East News Analysis Platform
-**Khabr — Syria & Middle East News Analysis Platform** · Category: Content website
-> Project overview and scope; this repository contains documentation only and does not include implementation source code.
+# Khabr: Arabic background reference on Syria and the region
 
-## Project overview
-A news and political analysis website aimed at Syrians inside and outside the country, with daily updates, in-depth analyses, humanitarian reports, interactive maps, and a chronological archive of events.
+Category: Content website · Astro static site, Arabic RTL.
 
-## Highlights
-- Interactive maps of areas and control zones, and a chronological archive of events
-- Daily updates on political and security conditions with in-depth analyses from analysts
-- Hosted on Cloudflare, SSL secured, and compliant with AdSense/Adsterra/Monetag/Zeydoo policies
+## What it is
+A neutral Arabic reference site with evergreen background posts about Syria and the region: cities, governorates, rivers, history and institutions. Every post is built from a cited Wikipedia article and shows its source. The site does not publish breaking news or contemporary political commentary.
 
-## Role
-Developing an Arabic news and analysis platform that includes content organization, archiving, and responsive interactive presentation.
+## Implementation
+- Astro content collections with a `خلفية` (background) post type and source validation.
+- Category pages, search page, ad slot component, honest About page.
+- Unit tests (6) for sourcing rules; `npm run build` passes.
+- Docker: `Dockerfile` and `docker-compose.yml`; CI builds the image and runs a smoke test.
+- Hosting: Vercel (root directory `websites`). GitHub Pages is not used.
 
-## Technologies used
-HTML/CSS/JS, Cloudflare Pages, SSL/HTTPS, SEO, AdSense
+## Run locally
+```
+cd websites && npm ci && npm run dev
+docker compose up --build
+```
 
-Details in [TECHSTACK.md](./TECHSTACK.md).
+## Future development
+- Grow from 10 to 30 background posts, then more.
+- Real ad accounts once approved.
+- Related-posts and timeline views.
