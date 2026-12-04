@@ -19,6 +19,6 @@ docker compose up --build
 ```
 
 ## Future development
-- Grow from 10 to 30 background posts, then more.
+- 30 background posts published; more to be added.
 - Real ad accounts once approved.
 - Related-posts and timeline views.
